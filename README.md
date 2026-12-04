@@ -1,5 +1,4 @@
-# OpenCap-Core
-Robotics class Project
+# RL 
 
-[Opencap webapp](https://app.opencap.ai)
-[Opencap github](https://github.com/opencap-org/opencap-core)
+
+(Robotic Arm Manipulation with Reinforcement Learning)[https://www.youtube.com/watch?v=z1Lnlw2m8dg&list=PLOkmXPXHDP22VQmr37DFuJr6k30setQ2w&index=1]
