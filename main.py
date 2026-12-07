@@ -61,6 +61,7 @@ if __name__ == "__main__":
             score += reward
             agent.remember(observation, action, reward, next_observation, done)
             agent.learn()
+            observation = next_observation
 
         writer.add_scalar(f"Score - {episode_identifier}", score, global_step=i)
     
