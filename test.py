@@ -5,6 +5,7 @@ import numpy as np
 import robosuite as suite
 from robosuite.wrappers import GymWrapper
 from torch.utils.tensorboard import SummaryWriter
+from td3_torch import Agent
 
 
 if __name__ == "__main__":
@@ -31,3 +32,14 @@ if __name__ == "__main__":
 
     # Wrap environment to Gym standard
     env = GymWrapper(env)
+    actor_learning_rate = 0.001
+    critic_learning_rate = 0.001
+    batch_size = 128
+    layer1_size = 256
+    layer2_size = 128
+    
+    agent = Agent(actor_learning_rate=actor_learning_rate, critic_learning_rate=critic_learning_rate, tau=0.005, 
+                  input_dims=env.observation_space.shape, env=env, n_actions=env.action_space.shape[0],
+                  layer1_size=layer1_size, layer2_size=layer2_size, batch_size=batch_size)
+
+    
