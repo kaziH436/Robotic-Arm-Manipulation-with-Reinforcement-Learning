@@ -43,7 +43,7 @@ if __name__ == "__main__":
                   layer1_size=layer1_size, layer2_size=layer2_size, batch_size=batch_size)
 
     
-    n_games = 10000
+    n_games = 3
     best_score = 0
     episode_identifier = f"0 - actor_learning_rate={actor_learning_rate} critic_learning_rate={critic_learning_rate} layer1_size={layer1_size} layer2_size={layer2_size}"
     
