@@ -43,3 +43,21 @@ if __name__ == "__main__":
                   layer1_size=layer1_size, layer2_size=layer2_size, batch_size=batch_size)
 
     
+    n_games = 10000
+    best_score = 0
+    episode_identifier = f"0 - actor_learning_rate={actor_learning_rate} critic_learning_rate={critic_learning_rate} layer1_size={layer1_size} layer2_size={layer2_size}"
+    
+    agent.load_models()
+
+    for i in range(n_games):
+        observation = env.reset()
+        done = False
+        score = 0
+
+        while not done:
+            action = agent.choose_action(observation)
+            next_observation, reward, done, info = env.step(action)
+            score += reward
+            observation = next_observation
+
+        print(f"Episode: {i} Score: {score}")
