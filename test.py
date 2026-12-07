@@ -43,7 +43,7 @@ if __name__ == "__main__":
                   layer1_size=layer1_size, layer2_size=layer2_size, batch_size=batch_size)
 
     
-    n_games = 3
+    n_games = 3 # Does three steps
     best_score = 0
     episode_identifier = f"0 - actor_learning_rate={actor_learning_rate} critic_learning_rate={critic_learning_rate} layer1_size={layer1_size} layer2_size={layer2_size}"
     
@@ -55,9 +55,11 @@ if __name__ == "__main__":
         score = 0
 
         while not done:
-            action = agent.choose_action(observation)
+            action = agent.choose_action(observation, validation=True)
             next_observation, reward, done, info = env.step(action)
+            env.render()
             score += reward
             observation = next_observation
+            time.sleep(0.03)
 
         print(f"Episode: {i} Score: {score}")
