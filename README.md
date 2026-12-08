@@ -2,7 +2,7 @@
 
 The project exploring continuous-control reinforcement learning for robotic manipulation. The repository contains a PyTorch implementation of the Twin Delayed Deep Deterministic Policy Gradient (TD3) agent.
 
-The project follows and extens on the [Robotic Arm Manipulation with Reinforcement Learning video series](https://www.youtube.com/watch?v=z1Lnlw2m8dg&list=PLOkmXPXHDP22VQmr37DFuJr6k30setQ2w&index=1).
+The project extends on the [Robotic Arm Manipulation with Reinforcement Learning video series](https://www.youtube.com/watch?v=z1Lnlw2m8dg&list=PLOkmXPXHDP22VQmr37DFuJr6k30setQ2w&index=1).
 
 > **TO-DO:** Parts 1–4 and approximately half of part 5 are complete. The environment and agent components are present, but the training/evaluation loop and the research extensions described below are not yet wired into an end-to-end experiment. 
 
