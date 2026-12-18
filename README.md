@@ -128,4 +128,4 @@ Record concrete, verifiable examples of what broke during development, where an 
 | _Add an observed example_ | _Describe the incorrect behavior or suggestion_ | _Test, output, or code inspection that exposed it_ | _Correction and takeaway_ |
 
 ## Demo
-(The Slides)[https://docs.google.com/presentation/d/1c5AS22njCWU7UGvOq7Scs2Pc3vMk3Xvq0lzLsN1vKak/edit?slide=id.h26e93b2c092719ed_0_1#slide=id.h26e93b2c092719ed_0_1]
+[The Slides](https://docs.google.com/presentation/d/1c5AS22njCWU7UGvOq7Scs2Pc3vMk3Xvq0lzLsN1vKak/edit?slide=id.h26e93b2c092719ed_0_1#slide=id.h26e93b2c092719ed_0_1)
