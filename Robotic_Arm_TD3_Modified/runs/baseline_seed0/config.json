@@ -1,0 +1,12 @@
+{
+  "sensor_delay": 0,
+  "action_delay": 0,
+  "history": 0,
+  "reward_mode": "dense",
+  "experiment": "baseline",
+  "episodes": 500,
+  "seed": 0,
+  "horizon": 300,
+  "penalty": 0.1,
+  "buffer_size": 200000
+}
