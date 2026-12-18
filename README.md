@@ -114,18 +114,5 @@ Compare the RoboSuite dense reward against one or more alternatives:
 
 Use the same training setup and report convergence speed, final task success/return, and motion smoothness. Define the smoothness and penalty metrics before running the comparison, and record the reward coefficients so results are reproducible.
 
-## Demo and deliverables
-
-1. **Slides:** Present the motivation, research papers, method, experimental setup, results, and conclusions.
-2. **Extension study:** Demonstrate the sensor/action-delay and reward-function experiments, once implemented and evaluated.
-
-## AI-assisted development: breakages and lessons
-
-Record concrete, verifiable examples of what broke during development, where an AI-generated suggestion was incorrect, how the issue was detected, and what was learned. No project-specific AI failure or debugging incident is documented in the repository yet; fill in this log from actual development rather than inventing examples.
-
-| Date / component | What broke or what AI got wrong | How it was caught | Fix and lesson |
-| --- | --- | --- | --- |
-| _Add an observed example_ | _Describe the incorrect behavior or suggestion_ | _Test, output, or code inspection that exposed it_ | _Correction and takeaway_ |
-
 ## Demo
 [The Slides](https://docs.google.com/presentation/d/1c5AS22njCWU7UGvOq7Scs2Pc3vMk3Xvq0lzLsN1vKak/edit?slide=id.h26e93b2c092719ed_0_1#slide=id.h26e93b2c092719ed_0_1)
