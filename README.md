@@ -4,8 +4,6 @@ The project exploring continuous-control reinforcement learning for robotic mani
 
 The project extends on the [Robotic Arm Manipulation with Reinforcement Learning video series](https://www.youtube.com/watch?v=z1Lnlw2m8dg&list=PLOkmXPXHDP22VQmr37DFuJr6k30setQ2w&index=1).
 
-> **TO-DO:** Parts 1–4 and approximately half of part 5 are complete. The environment and agent components are present, but the training/evaluation loop and the research extensions described below are not yet wired into an end-to-end experiment. 
-
 ## Project goals
 
 - Train a robot arm to manipulate objects using continuous actions.
@@ -129,4 +127,5 @@ Record concrete, verifiable examples of what broke during development, where an 
 | --- | --- | --- | --- |
 | _Add an observed example_ | _Describe the incorrect behavior or suggestion_ | _Test, output, or code inspection that exposed it_ | _Correction and takeaway_ |
 
-When using AI assistance, verify generated code against the environment API, tensor/action shapes, and measured experiment outputs. Keep the failing case or relevant evidence so the conclusion can be reproduced.
+## Demo
+(The Slides)[https://docs.google.com/presentation/d/1c5AS22njCWU7UGvOq7Scs2Pc3vMk3Xvq0lzLsN1vKak/edit?slide=id.h26e93b2c092719ed_0_1#slide=id.h26e93b2c092719ed_0_1]
